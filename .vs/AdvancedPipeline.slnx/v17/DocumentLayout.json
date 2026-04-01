@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\aprog\\AdvancedPipeline\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F96AF6D-85EC-3400-560E-D3E424262C77}|src\\AdvancedCalculator\\AdvancedCalculator.csproj|d:\\aprog\\advancedpipeline\\src\\advancedcalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F96AF6D-85EC-3400-560E-D3E424262C77}|src\\AdvancedCalculator\\AdvancedCalculator.csproj|solutionrelative:src\\advancedcalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D10CD0F-A6EE-4318-C4C3-44C2C9FE0C92}|tests\\AdvancedCalculator.Tests\\AdvancedCalculator.Tests.csproj|d:\\aprog\\advancedpipeline\\tests\\advancedcalculator.tests\\statisticscalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D10CD0F-A6EE-4318-C4C3-44C2C9FE0C92}|tests\\AdvancedCalculator.Tests\\AdvancedCalculator.Tests.csproj|solutionrelative:tests\\advancedcalculator.tests\\statisticscalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D10CD0F-A6EE-4318-C4C3-44C2C9FE0C92}|tests\\AdvancedCalculator.Tests\\AdvancedCalculator.Tests.csproj|d:\\aprog\\advancedpipeline\\tests\\advancedcalculator.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D10CD0F-A6EE-4318-C4C3-44C2C9FE0C92}|tests\\AdvancedCalculator.Tests\\AdvancedCalculator.Tests.csproj|solutionrelative:tests\\advancedcalculator.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F96AF6D-85EC-3400-560E-D3E424262C77}|src\\AdvancedCalculator\\AdvancedCalculator.csproj|d:\\aprog\\advancedpipeline\\src\\advancedcalculator\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F96AF6D-85EC-3400-560E-D3E424262C77}|src\\AdvancedCalculator\\AdvancedCalculator.csproj|solutionrelative:src\\advancedcalculator\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F96AF6D-85EC-3400-560E-D3E424262C77}|src\\AdvancedCalculator\\AdvancedCalculator.csproj|d:\\aprog\\advancedpipeline\\src\\advancedcalculator\\statisticscalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F96AF6D-85EC-3400-560E-D3E424262C77}|src\\AdvancedCalculator\\AdvancedCalculator.csproj|solutionrelative:src\\advancedcalculator\\statisticscalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StatisticsCalculatorTests.cs",
+              "DocumentMoniker": "D:\\aprog\\AdvancedPipeline\\tests\\AdvancedCalculator.Tests\\StatisticsCalculatorTests.cs",
+              "RelativeDocumentMoniker": "tests\\AdvancedCalculator.Tests\\StatisticsCalculatorTests.cs",
+              "ToolTip": "D:\\aprog\\AdvancedPipeline\\tests\\AdvancedCalculator.Tests\\StatisticsCalculatorTests.cs",
+              "RelativeToolTip": "tests\\AdvancedCalculator.Tests\\StatisticsCalculatorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T09:38:49.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\aprog\\AdvancedPipeline\\tests\\AdvancedCalculator.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "tests\\AdvancedCalculator.Tests\\UnitTest1.cs",
+              "ToolTip": "D:\\aprog\\AdvancedPipeline\\tests\\AdvancedCalculator.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "tests\\AdvancedCalculator.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T09:31:09.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\aprog\\AdvancedPipeline\\src\\AdvancedCalculator\\Program.cs",
+              "RelativeDocumentMoniker": "src\\AdvancedCalculator\\Program.cs",
+              "ToolTip": "D:\\aprog\\AdvancedPipeline\\src\\AdvancedCalculator\\Program.cs",
+              "RelativeToolTip": "src\\AdvancedCalculator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T09:29:51.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StatisticsCalculator.cs",
+              "DocumentMoniker": "D:\\aprog\\AdvancedPipeline\\src\\AdvancedCalculator\\StatisticsCalculator.cs",
+              "RelativeDocumentMoniker": "src\\AdvancedCalculator\\StatisticsCalculator.cs",
+              "ToolTip": "D:\\aprog\\AdvancedPipeline\\src\\AdvancedCalculator\\StatisticsCalculator.cs",
+              "RelativeToolTip": "src\\AdvancedCalculator\\StatisticsCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T09:27:41.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\aprog\\AdvancedPipeline\\src\\AdvancedCalculator\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\AdvancedCalculator\\Class1.cs",
+              "ToolTip": "D:\\aprog\\AdvancedPipeline\\src\\AdvancedCalculator\\Class1.cs",
+              "RelativeToolTip": "src\\AdvancedCalculator\\Class1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T09:25:17.253Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
